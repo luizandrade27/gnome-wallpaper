@@ -1,0 +1,13 @@
+# Gnome Live Wallpaper Gitignore
+
+# Compiled schema binaries
+schemas/gschemas.compiled
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+
+# Backup or temporary editor files
+*~
+*.swp
+*.swo

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-live-wallpaper" path="/org/gnome/shell/extensions/gnome-live-wallpaper/">
+    <key name="wallpaper-path" type="s">
+      <default>""</default>
+      <summary>Path to the live wallpaper file (GIF or video)</summary>
+      <description>The absolute path of the GIF or video (MP4/WebM) file to use as background.</description>
+    </key>
+    <key name="mute-audio" type="b">
+      <default>true</default>
+      <summary>Mute video audio</summary>
+      <description>Whether to play the video without sound.</description>
+    </key>
+    <key name="hwdec" type="s">
+      <default>"auto"</default>
+      <summary>Hardware decoding method</summary>
+      <description>Hardware decoding method passed to mpv (e.g., auto, no, vaapi, nvdec).</description>
+    </key>
+    <key name="custom-args" type="s">
+      <default>""</default>
+      <summary>Custom mpv arguments</summary>
+      <description>Extra command line arguments to pass to mpv.</description>
+    </key>
+  </schema>
+</schemalist>

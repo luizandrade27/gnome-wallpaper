@@ -1,0 +1,12 @@
+{
+  "uuid": "gnome-live-wallpaper@antigravity.coder",
+  "name": "Gnome Live Wallpaper",
+  "description": "Sets any GIF or MP4/WebM video file as your live desktop wallpaper using mpv.",
+  "shell-version": [
+    "45",
+    "46",
+    "47"
+  ],
+  "url": "https://github.com/joaop/gnome-live-wallpaper",
+  "settings-schema": "org.gnome.shell.extensions.gnome-live-wallpaper"
+}
